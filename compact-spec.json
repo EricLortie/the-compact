@@ -1,0 +1,121 @@
+{
+  "schema": "commons.compact.v1",
+  "version": "0.9-pre1.0",
+  "status": "pre-1.0-draft",
+  "canonicalRepo": "https://github.com/EricLortie/the-compact",
+  "sourceAvailable": true,
+  "osiOpenSource": false,
+  "baseSpdx": "PolyForm-Small-Business-1.0.0",
+  "baseLicenseUrl": "https://polyformproject.org/licenses/small-business/1.0.0",
+  "customSpdxRef": "LicenseRef-Commons-Compact-0.9-pre1",
+  "vendoringRequired": true,
+  "tdmReservation": {
+    "euDsmDirectiveArt4_3OptOut": true,
+    "contentSignal": "search=yes, ai-input=yes, ai-train=no",
+    "independentUserToolPassThroughGranted": false
+  },
+  "smallBusinessThresholds": {
+    "allConditionsMustHold": true,
+    "controlAggregation": true,
+    "workers": {
+      "operator": "<",
+      "exclusiveUpperBound": 100,
+      "inclusiveMax": 99,
+      "scope": "employees_and_independent_contractors"
+    },
+    "annualRevenue": {
+      "operator": "<",
+      "exclusiveUpperBoundUsd": 1000000,
+      "baseYear": 2019,
+      "cpiAdjusted": true,
+      "cpiSeries": "BLS_CPI_U_US_CITY_AVG_ALL_ITEMS_NSA_1982_1984_100",
+      "revenuePeriod": "prior_tax_year"
+    }
+  },
+  "additionalPermissions": {
+    "grant1PersonalNonProxy": true,
+    "grant2FunctionGatedCommons": [
+      "accredited_civilian_educational_institutions",
+      "public_libraries_and_museums",
+      "nonprofit_arts_and_in_person_community_spaces",
+      "registered_charities_and_mutual_aid",
+      "independent_civilian_ai_safety_research"
+    ],
+    "grant2ControlAggregation": true,
+    "grant2ExcludesDefenseAcademiesAndUarcs": true,
+    "grant2RoutineMunicipalItProvisioningAllowed": true,
+    "grant3SmallCivilianGovernmentCapB": {
+      "allConditionsMustHold": true,
+      "nonSubdivision": true,
+      "sovereignFundAggregation": true,
+      "intergovernmentalTransfersExcludeDonorBudget": true,
+      "fxConversionBasis": "fiscal_year_annual_average_usd",
+      "jurisdictionPopulation": {
+        "operator": "<",
+        "exclusiveUpperBound": 500000,
+        "inclusiveMax": 499999,
+        "basis": "latest_official_census_total_residents"
+      },
+      "annualOperatingBudget": {
+        "operator": "<",
+        "exclusiveUpperBoundUsd": 500000000,
+        "baseYear": 2026,
+        "cpiAdjusted": true,
+        "cpiSeries": "BLS_CPI_U_US_CITY_AVG_ALL_ITEMS_NSA_1982_1984_100",
+        "budgetPeriod": "annual_general_government_spending_including_capital_and_off_budget"
+      },
+      "controlledSovereignFundAum": {
+        "operator": "<",
+        "exclusiveUpperBoundUsd": 500000000,
+        "baseYear": 2026,
+        "cpiAdjusted": true,
+        "cpiSeries": "BLS_CPI_U_US_CITY_AVG_ALL_ITEMS_NSA_1982_1984_100",
+        "basis": "combined_controlled_swf_and_commercial_public_enterprise_aum"
+      }
+    },
+    "cumulativeGuardrails": [
+      "civilian_and_non_harm_only",
+      "no_proprietary_commercial_or_sponsor_directed_ai_training_or_benchmarking",
+      "anti_laundering_and_anti_sponsor_capture"
+    ],
+    "unrestrictedOpenPublicationPublicInterestGrantsPermitted": true,
+    "largeEntityFreeAuditOrFleetEvalPermitted": false
+  },
+  "boundaryVerificationFixtures": [
+    {
+      "id": "small_business_exact_workers_excluded",
+      "inputs": { "workers": 100, "priorTaxYearRevenue": "below_cpi_adjusted_threshold" },
+      "expectedQualified": false
+    },
+    {
+      "id": "small_business_exact_cpi_revenue_excluded",
+      "inputs": { "workers": 99, "priorTaxYearRevenue": "exact_cpi_adjusted_1000000_usd_2019" },
+      "expectedQualified": false
+    },
+    {
+      "id": "small_business_just_below_cpi_revenue_qualified",
+      "inputs": { "workers": 99, "priorTaxYearRevenue": "just_below_cpi_adjusted_1000000_usd_2019" },
+      "expectedQualified": true
+    },
+    {
+      "id": "grant3_exact_population_excluded",
+      "inputs": { "population": 500000, "annualOperatingBudget": "below_cpi_adjusted_threshold", "controlledSovereignFundAum": "below_cpi_adjusted_threshold" },
+      "expectedQualified": false
+    },
+    {
+      "id": "grant3_exact_cpi_budget_excluded",
+      "inputs": { "population": 499999, "annualOperatingBudget": "exact_cpi_adjusted_500000000_usd_2026", "controlledSovereignFundAum": "below_cpi_adjusted_threshold" },
+      "expectedQualified": false
+    },
+    {
+      "id": "grant3_exact_cpi_swf_aum_excluded",
+      "inputs": { "population": 499999, "annualOperatingBudget": "below_cpi_adjusted_threshold", "controlledSovereignFundAum": "exact_cpi_adjusted_500000000_usd_2026" },
+      "expectedQualified": false
+    },
+    {
+      "id": "grant3_just_below_cpi_budget_and_aum_qualified",
+      "inputs": { "population": 499999, "annualOperatingBudget": "just_below_cpi_adjusted_500000000_usd_2026", "controlledSovereignFundAum": "just_below_cpi_adjusted_500000000_usd_2026" },
+      "expectedQualified": true
+    }
+  ]
+}
