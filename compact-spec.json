@@ -1,13 +1,27 @@
 {
   "schema": "commons.compact.v1",
-  "version": "0.9-pre1.0",
+  "version": "0.10-pre1.0",
   "status": "pre-1.0-draft",
   "canonicalRepo": "https://github.com/EricLortie/the-compact",
   "sourceAvailable": true,
   "osiOpenSource": false,
-  "baseSpdx": "PolyForm-Small-Business-1.0.0",
-  "baseLicenseUrl": "https://polyformproject.org/licenses/small-business/1.0.0",
-  "customSpdxRef": "LicenseRef-Commons-Compact-0.9-pre1",
+  "spdx": "LicenseRef-Commons-Compact-0.10-pre1",
+  "smallBusinessGrant": {
+    "baseTextSpdx": "PolyForm-Small-Business-1.0.0",
+    "baseTextUrl": "https://polyformproject.org/licenses/small-business/1.0.0",
+    "baseTextReproducedWithoutChange": true,
+    "limitedByUniversalConditions": true
+  },
+  "universalConditions": {
+    "appliesTo": ["small_business_grant", "grant_1", "grant_2", "grant_3"],
+    "conditions": [
+      "civilian_and_non_harm_only",
+      "no_proprietary_commercial_or_sponsor_directed_ai_training_or_benchmarking",
+      "anti_laundering_and_anti_sponsor_capture"
+    ],
+    "fictionalSimulatedOrInGameConflictPermitted": true,
+    "inProductAiNotSoldSeparatelyPermitted": true
+  },
   "vendoringRequired": true,
   "tdmReservation": {
     "euDsmDirectiveArt4_3OptOut": true,
@@ -73,11 +87,7 @@
         "basis": "combined_controlled_swf_and_commercial_public_enterprise_aum"
       }
     },
-    "cumulativeGuardrails": [
-      "civilian_and_non_harm_only",
-      "no_proprietary_commercial_or_sponsor_directed_ai_training_or_benchmarking",
-      "anti_laundering_and_anti_sponsor_capture"
-    ],
+    "subjectToUniversalConditions": true,
     "unrestrictedOpenPublicationPublicInterestGrantsPermitted": true,
     "largeEntityFreeAuditOrFleetEvalPermitted": false
   },
