@@ -1,0 +1,10 @@
+# Enforce LF line endings so canonical license file SHA-256 digests match across platforms.
+LICENSE text eol=lf
+LICENSE-ADDITIONAL-PERMISSIONS.md text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.template text eol=lf
