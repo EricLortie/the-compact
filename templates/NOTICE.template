@@ -1,0 +1,45 @@
+<PROJECT NAME> — NOTICE
+=======================
+
+Required Notice: Copyright (c) <YEAR> <LICENSOR NAME> (<PROJECT URL>)
+
+
+Licensing (Source-Available — Not Open Source)
+----------------------------------------------
+This software is SOURCE-AVAILABLE, not OSI-approved open source, and must not
+be described as "open source."
+
+  - Project: <PROJECT NAME> (<PROJECT URL>)
+  - Covered edition: <COVERED EDITION OR COMMIT RANGE, e.g., this commit forward>
+  - Licensor: <LICENSOR NAME>
+  - Contact: <CONTACT EMAIL>
+
+This edition adopts The Compact v0.11-pre1.0
+(https://github.com/EricLortie/the-compact/tree/v0.11-pre1.0;
+SPDX: LicenseRef-Commons-Compact-0.11-pre1).
+
+  - LICENSE and LICENSE-ADDITIONAL-PERMISSIONS.md together grant rights.
+  - COMMERCIAL_LICENSE.md explains how to request a separate written agreement.
+
+Pinned upstream provenance:
+  - Release commit: b3a81ea15220d7dee36e5e12363dea9d7db2acaa
+  - Annotated tag object: 67faceeb75e53196151be883b71eb46068971c70
+  - LICENSE SHA-256 (LF): 5da4e0ec104ddfba30142cc5f901a131798464e77df90477bdb8cc6313ffb384
+  - LICENSE-ADDITIONAL-PERMISSIONS.md SHA-256 (LF): 260364ec4b506e6b388ba1c3a40de0383ec4860323bd92c9fda1e684e510df03
+
+Earlier editions published prior to adopting this version remain governed by
+the license terms carried in those copies.
+
+
+Third-Party Components and Separately Licensed Material
+-------------------------------------------------------
+Third-party libraries, assets, datasets, and separately licensed works retain
+their own respective licenses and notices:
+
+  - <LIST OR LINK YOUR THIRD-PARTY DEPENDENCY / MEDIA NOTICES HERE>
+
+
+No Warranty
+-----------
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. See the
+No Liability section of LICENSE.

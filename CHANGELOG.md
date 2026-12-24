@@ -1,0 +1,28 @@
+# Changelog — The Compact
+
+All published versions of The Compact are tagged immutably with annotated git tags. Earlier adopted editions of any project retain the terms carried in those copies.
+
+## `v0.11-pre1.0` — 2026-12-20
+
+- **Annotated tag:** `v0.11-pre1.0` (tag object `67faceeb75e53196151be883b71eb46068971c70`)
+- **Release commit:** `b3a81ea15220d7dee36e5e12363dea9d7db2acaa`
+- **SPDX identifier:** `LicenseRef-Commons-Compact-0.11-pre1`
+- **File digests (LF SHA-256):**
+  - `LICENSE`: `5da4e0ec104ddfba30142cc5f901a131798464e77df90477bdb8cc6313ffb384`
+  - `LICENSE-ADDITIONAL-PERMISSIONS.md`: `260364ec4b506e6b388ba1c3a40de0383ec4860323bd92c9fda1e684e510df03`
+
+### Changes from `v0.9-pre1.0`
+- Replaced embedded PolyForm Small Business 1.0.0 text in `LICENSE` with original, self-contained **Common terms** and **Small Business Grant** wording (including first-tax-year cumulative group revenue, annual CPI-U calculation convention, single counting across commonly controlled groups, and 32-day first-notice cure).
+- Elevated the three **Universal Conditions** into `LICENSE` so they narrow **all four grants** (Small Business Grant plus Commons Grants 1–3), explicitly requiring frontier AI developers to obtain a separate agreement.
+- Clarified **Grant 2 independent third-party safety evaluations** (including lawful access to closed models, open publication, and up to 90 days of confidential remediation reporting).
+- Clarified the **in-product AI exception** (AI shipping and running only inside the software or a built mod/game/experience, not offered separately) and inference-only clarification.
+- Added **Section 6.3 (Original gameplay coverage)** permitting original commentary, tutorials, and ad-supported streams of authorized gameplay with attribution and participant/third-party rights safeguards.
+- Standardized companion filename from `COMPACT-ADDITIONAL-PERMISSIONS.md` to `LICENSE-ADDITIONAL-PERMISSIONS.md` and canonical `Pinned-Compact:` tree URL format.
+
+*(Note: commit `94a0c435c1c9f646541c4144699afdcb0d48900b` was an untagged intermediate `v0.10-pre1.0` commit superseded by `v0.11-pre1.0`; do not pin to `94a0c43`.)*
+
+## `v0.9-pre1.0` — 2026-12-19
+
+- **Annotated tag:** `v0.9-pre1.0` (tag object `fca28f5c7450439af1186d8616308f44615b5dba`)
+- **Release commit:** `9e39283f56bc35dd67e2f88d84598cb3a9de8183`
+- **Summary:** Initial pre-1.0 working package pairing verbatim PolyForm Small Business License 1.0.0 (`LICENSE`) with `COMPACT-ADDITIONAL-PERMISSIONS.md` (Commons Grants 1–3, Universal Conditions on Grants 1–3, and EU DSM Directive 2019/790 Art. 4(3) TDM opt-out).

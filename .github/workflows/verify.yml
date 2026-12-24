@@ -1,0 +1,26 @@
+name: Verify The Compact
+
+on:
+  push:
+    branches:
+      - main
+      - "draft/**"
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Self-check Compact consistency
+        run: python -B scripts/verify_compact.py --self-check --strict-lf
+
+      - name: Run Compact verification tests
+        run: python -B -m unittest discover -s tests -v
