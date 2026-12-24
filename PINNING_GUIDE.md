@@ -20,9 +20,13 @@ Verify your copied files match the published LF SHA-256 digests recorded in the 
   - Non-retroactivity (earlier published editions retain their own terms).
 - Create `COMMERCIAL_LICENSE.md` from [`templates/COMMERCIAL_LICENSE.template.md`](templates/COMMERCIAL_LICENSE.template.md) so non-qualifying organizations know how to request a separate written agreement.
 
-## 3. Declare the SPDX Identifier & Crawler Signals
+## 3. Declare the SPDX Identifier, Badge & Crawler Signals
 
 - Use `LicenseRef-Commons-Compact-1.0.0-rc1` (accompanied by the full text of both files) in package manifests (`package.json`, `pyproject.toml`, OCI image labels, SBOMs).
+- Optional README badge (once tagged):
+  ```markdown
+  [![License: The Compact v1.0.0-rc1](https://img.shields.io/badge/License-The_Compact_v1.0.0--rc1-2b6cb0.svg)](https://github.com/EricLortie/the-compact/tree/v1.0.0-rc1)
+  ```
 - If your project hosts public web pages or docs, adopt the `Content-Signal: search=yes, ai-input=yes, ai-train=no` header from [`ROBOTS_AND_SIGNALS.txt`](ROBOTS_AND_SIGNALS.txt) in your `robots.txt`.
 
 ## 4. Verify Your Repository & Distributed Packages

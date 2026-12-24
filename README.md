@@ -1,8 +1,21 @@
 # The Compact · `v1.0.0-rc1` (Release Candidate — Draft)
 
+[![License: The Compact v1.0.0-rc1 (Draft)](https://img.shields.io/badge/License-The_Compact_v1.0.0--rc1_(Draft)-d97706.svg)](https://github.com/EricLortie/the-compact/tree/v1.0.0-rc1)
+
 **The Compact** is a **source-available** software license built for independent builders, small businesses and worker cooperatives, educators, cultural and community spaces, independent civilian AI safety researchers, and small civilian public bodies. It is **not** OSI-approved open source and must not be described as open source.
 
 > **Release candidate (not yet tagged):** `v1.0.0-rc1` is a draft release candidate pending owner and Canadian IP counsel review (see [COUNSEL_REVIEW_CHECKLIST.md](COUNSEL_REVIEW_CHECKLIST.md)). **Do not pin production editions to `v1.0.0-rc1` yet**; active editions should pin [`v0.11-pre1.0`](https://github.com/EricLortie/the-compact/tree/v0.11-pre1.0) until `v1.0.0` is tagged. **If any summary below differs from [LICENSE](LICENSE) or [LICENSE-ADDITIONAL-PERMISSIONS.md](LICENSE-ADDITIONAL-PERMISSIONS.md), those two legal files govern.**
+
+## Human-Readable Summary (The Deed)
+
+- **You CAN** run, study, modify, host, and share the software royalty-free if you are:
+  - an **individual or household** acting privately (Grant 1),
+  - a **small business, sole trader, or worker cooperative** with `< 100` workers and `< USD 1M` revenue (2019 CPI-U, group-wide),
+  - an **accredited civilian school/university, public library, museum, nonprofit community space, charity, or independent civilian AI safety lab** within its qualifying function (Grant 2), or
+  - a **small civilian government or Indigenous nation** (`< 500k` residents, `< USD 500M` spending & controlled SWF/enterprise AUM, 2026 CPI-U) (Grant 3).
+- **You CANNOT** rely on any public grant if you are a **frontier AI developer**, a **large commercial organization** (`>= 100` workers or `>= USD 1M` 2019 CPI-U), a **larger government**, or a **military / defense / policing / intelligence / mass-surveillance** entity — or use the software (or its outputs/trajectories) for **commercial, proprietary, frontier, or sponsor-directed AI training or benchmarking** (even if published openly).
+- **On these conditions:** Include both complete license files, `NOTICE`, and `Required Notice:` lines when distributing; identify modifications; respect the express **EU Directive 2019/790 Art. 4(3) TDM opt-out** (`ai-train=no`).
+- **Questions or edge cases?** Read **[FAQ.md](FAQ.md)** (*"Why not MIT / AGPL / BSL / FSL / PolyForm?"* + *"Am I covered?"* scenarios).
 
 ## Read Both Parts Together
 
@@ -46,9 +59,15 @@ The Compact is drawn to keep large commercial incumbents, frontier AI labs, mili
 | SPDX identifier | `LicenseRef-Commons-Compact-1.0.0-rc1` |
 | Content-Signal (TDM) | `search=yes, ai-input=yes, ai-train=no` |
 
+## Projects Using The Compact
+
+- **The Liminal** — [l1m1n4l.xyz](https://l1m1n4l.xyz) ([licensing guide](https://l1m1n4l.xyz/license/)) — Opt-in physics-bound dream engine and collaborative AI safety research platform.
+- **LaborForge** — [github.com/EricLortie/laborforge-release](https://github.com/EricLortie/laborforge-release) — Docker-based, multi-tenant platform for autonomous AI agent ecosystems.
+
 ## Adopting & Verifying The Compact
 
-- **[PINNING_GUIDE.md](PINNING_GUIDE.md)** — Step-by-step instructions to adopt a pinned release cleanly.
+- **[FAQ.md](FAQ.md)** — *"Why not MIT / AGPL / BSL / PolyForm?"* comparison table and concrete *"Am I covered?"* scenarios.
+- **[PINNING_GUIDE.md](PINNING_GUIDE.md)** — Step-by-step instructions (and copy-paste README badge) to adopt a pinned release cleanly.
 - **[templates/NOTICE.template](templates/NOTICE.template)** & **[templates/COMMERCIAL_LICENSE.template.md](templates/COMMERCIAL_LICENSE.template.md)** — Starter templates for adopting repositories.
 - **[ROBOTS_AND_SIGNALS.txt](ROBOTS_AND_SIGNALS.txt)** — Machine-readable `robots.txt` / EU DSM Art. 4(3) TDM opt-out template.
 - **[compact-spec.json](compact-spec.json)** — Machine-readable registry of thresholds, grants, universal conditions, and boundary test fixtures.
