@@ -227,6 +227,9 @@ Universal Condition 1, 2, or 3.
 ## 8. Termination, Severability, and Assignment
 
 1. **Violations, Good-Faith Notice Cure, and Small Business Grant Cure:**
+   The Compact's hard boundaries are the Universal Conditions, the Grant 1
+   Non-Proxy Condition, and each grant's audience, scope, and scale limits —
+   not accidental paperwork or attribution slips by good-faith commons users.
    Any use outside the scope, audience, or scale limits of Sections 2–4, or in
    breach of the Grant 1 Non-Proxy Condition or the Universal Conditions,
    automatically terminates permissions under the Commons Grants without

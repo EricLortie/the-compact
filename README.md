@@ -28,6 +28,13 @@ Every grant requires continuous compliance with the **three Universal Conditions
 
 Anything outside these grants requires a separate written agreement from the adopting project's licensor (see the project's `COMMERCIAL_LICENSE.md`).
 
+### What This License Cares About (and Doesn't)
+
+The Compact is drawn to keep large commercial incumbents, frontier AI labs, military/surveillance operations, and sponsor-captured research from freeloading on commons work — **not** to catch independent builders or good-faith commons users on technicalities:
+
+- **Organic small-business growth isn't an ambush:** Crossing 100 workers through ordinary hiring isn't what this license is trying to police. A previously qualifying small business or worker cooperative that reaches 100 workers solely through ordinary hiring (not M&A with a non-qualifying entity, while complying with all Universal Conditions) gets a **60-day transition window** to arrange a commercial agreement, wind down, or come back below the cap.
+- **Accidental notice slips aren't a trap:** Paperwork mistakes by teachers, libraries, hobbyists, or small communities aren't what this license cares about punishing. First-time, good-faith omissions of a required notice, license file, or attribution line in an otherwise qualifying Commons Grant distribution carry a **32-day cure period** after written notice — reserving immediate automatic termination for Universal Condition, Non-Proxy, and excluded scale or institutional breaches.
+
 ## Pinned Provenance (`v1.0.0-rc1` — Pending Tag)
 
 | Field | Value |
