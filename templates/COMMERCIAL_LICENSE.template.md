@@ -1,11 +1,11 @@
 # Commercial & Institutional Licensing — <PROJECT NAME>
 
 Required Notice: Copyright (c) <YEAR> <LICENSOR NAME> (<PROJECT URL>)
-Pinned-Compact: https://github.com/EricLortie/the-compact/tree/v0.11-pre1.0
+Pinned-Compact: https://github.com/EricLortie/the-compact/tree/v1.0.0-rc1
 
 <PROJECT NAME> is **source-available, not OSI-approved open source**. Its
 public terms ([`LICENSE`](LICENSE) + [`LICENSE-ADDITIONAL-PERMISSIONS.md`](LICENSE-ADDITIONAL-PERMISSIONS.md),
-pinned to [`EricLortie/the-compact@v0.11-pre1.0`](https://github.com/EricLortie/the-compact/tree/v0.11-pre1.0))
+pinned to [`EricLortie/the-compact@v1.0.0-rc1`](https://github.com/EricLortie/the-compact/tree/v1.0.0-rc1))
 govern only editions that adopt them; if this summary differs, those two
 license files govern. This page explains separate written agreements and does
 not grant or revoke rights.

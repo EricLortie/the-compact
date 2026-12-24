@@ -1,13 +1,13 @@
-# The Compact · `v0.11-pre1.0`
+# The Compact · `v1.0.0-rc1` (Release Candidate — Draft)
 
 **The Compact** is a **source-available** software license built for independent builders, small businesses and worker cooperatives, educators, cultural and community spaces, independent civilian AI safety researchers, and small civilian public bodies. It is **not** OSI-approved open source and must not be described as open source.
 
-> **Pre-1.0 working edition:** `v0.11-pre1.0` is the current working release (pending final Canadian IP counsel review ahead of `v1.0.0`). A project adopts a specific tagged edition prospectively; earlier copies keep their terms. **If any summary below differs from [LICENSE](LICENSE) or [LICENSE-ADDITIONAL-PERMISSIONS.md](LICENSE-ADDITIONAL-PERMISSIONS.md), those two legal files govern.**
+> **Release candidate (not yet tagged):** `v1.0.0-rc1` is a draft release candidate pending owner and Canadian IP counsel review (see [COUNSEL_REVIEW_CHECKLIST.md](COUNSEL_REVIEW_CHECKLIST.md)). **Do not pin production editions to `v1.0.0-rc1` yet**; active editions should pin [`v0.11-pre1.0`](https://github.com/EricLortie/the-compact/tree/v0.11-pre1.0) until `v1.0.0` is tagged. **If any summary below differs from [LICENSE](LICENSE) or [LICENSE-ADDITIONAL-PERMISSIONS.md](LICENSE-ADDITIONAL-PERMISSIONS.md), those two legal files govern.**
 
 ## Read Both Parts Together
 
 1. **[LICENSE](LICENSE)** — Scope and acceptance, common copyright/patent/no-liability terms, the **Small Business Grant**, and the **three Universal Conditions** that narrow all four grants.
-2. **[LICENSE-ADDITIONAL-PERMISSIONS.md](LICENSE-ADDITIONAL-PERMISSIONS.md)** — **Commons Grants 1–3**, creator/local-venue/independent-tool clarifications, original gameplay coverage (§6.3), express **EU Directive 2019/790 Art. 4(3) TDM opt-out** (§7), and termination/severability (§8).
+2. **[LICENSE-ADDITIONAL-PERMISSIONS.md](LICENSE-ADDITIONAL-PERMISSIONS.md)** — **Commons Grants 1–3**, creator/local-venue/independent-tool clarifications, original coverage/tutorials/demonstrations (§6.3), express **EU Directive 2019/790 Art. 4(3) TDM opt-out** (§7), and termination/good-faith notice cure/severability (§8).
 
 ## At a Glance — Which Grant Applies?
 
@@ -21,23 +21,21 @@ Every grant requires continuous compliance with the **three Universal Conditions
 
 | Grant | Who qualifies | Key limits |
 |---|---|---|
-| **Small Business Grant** (`LICENSE`) | Commercial businesses, sole traders, and worker cooperatives (not governments or excluded defense/policing/intelligence/surveillance contractors) | Aggregated under common control: **< 100** workers (employees + contractors) **and** prior tax year revenue **< USD 1,000,000** (2019 dollars, BLS CPI-U adjusted). 32-day first-notice cure. |
+| **Small Business Grant** (`LICENSE`) | Commercial businesses, sole traders, and worker cooperatives (not governments or excluded defense/policing/intelligence/surveillance contractors) | Aggregated under common control: **< 100** workers (employees + contractors; 60-day ordinary-hiring transition window) **and** prior tax year revenue **< USD 1,000,000** (2019 dollars, BLS CPI-U adjusted). 32-day first-notice cure. |
 | **Grant 1 — Personal** (`LICENSE-ADDITIONAL-PERMISSIONS.md` §2) | Natural persons acting solely in a private individual or household capacity | Non-proxy: void if used for, funded/directed by, or delivering outputs/models/datasets/evals to an unlicensed organization or government. |
 | **Grant 2 — Education, Culture & Research** (§3) | Accredited civilian K–12/colleges/universities; public libraries, museums, nonprofit arts/makerspaces/in-person community spaces; registered charities, mutual-aid groups, and independent civilian AI safety research groups | Strictly within the qualifying civilian function; free of majority governance/board/funding control by excluded commercial/frontier/defense entities. Excludes military/policing academies and UARCs. |
 | **Grant 3 — Small Civilian Government** (§4) | Municipal, regional, Indigenous, provincial/state, or national civilian government bodies for noncommercial public-benefit/civic resilience | All four must hold (no subdivision): **< 500,000** total residents, **< USD 500,000,000** (2026 CPI-U) annual general spending, and **< USD 500,000,000** (2026 CPI-U) controlled SWF/public-enterprise AUM. |
 
 Anything outside these grants requires a separate written agreement from the adopting project's licensor (see the project's `COMMERCIAL_LICENSE.md`).
 
-## Pinned Provenance (`v0.11-pre1.0`)
+## Pinned Provenance (`v1.0.0-rc1` — Pending Tag)
 
 | Field | Value |
 |---|---|
-| Annotated release | [`v0.11-pre1.0`](https://github.com/EricLortie/the-compact/tree/v0.11-pre1.0) |
-| Release commit | `b3a81ea15220d7dee36e5e12363dea9d7db2acaa` |
-| Annotated tag object | `67faceeb75e53196151be883b71eb46068971c70` |
-| SPDX identifier | `LicenseRef-Commons-Compact-0.11-pre1` |
-| `LICENSE` SHA-256 (LF) | `5da4e0ec104ddfba30142cc5f901a131798464e77df90477bdb8cc6313ffb384` |
-| `LICENSE-ADDITIONAL-PERMISSIONS.md` SHA-256 (LF) | `260364ec4b506e6b388ba1c3a40de0383ec4860323bd92c9fda1e684e510df03` |
+| Candidate release URL | [`v1.0.0-rc1`](https://github.com/EricLortie/the-compact/tree/v1.0.0-rc1) *(not yet tagged)* |
+| Release commit | *recorded upon tagging* |
+| Annotated tag object | *recorded upon tagging* |
+| SPDX identifier | `LicenseRef-Commons-Compact-1.0.0-rc1` |
 | Content-Signal (TDM) | `search=yes, ai-input=yes, ai-train=no` |
 
 ## Adopting & Verifying The Compact

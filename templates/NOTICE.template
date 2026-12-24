@@ -14,18 +14,18 @@ be described as "open source."
   - Licensor: <LICENSOR NAME>
   - Contact: <CONTACT EMAIL>
 
-This edition adopts The Compact v0.11-pre1.0
-(https://github.com/EricLortie/the-compact/tree/v0.11-pre1.0;
-SPDX: LicenseRef-Commons-Compact-0.11-pre1).
+This edition adopts The Compact v1.0.0-rc1
+(https://github.com/EricLortie/the-compact/tree/v1.0.0-rc1;
+SPDX: LicenseRef-Commons-Compact-1.0.0-rc1).
 
   - LICENSE and LICENSE-ADDITIONAL-PERMISSIONS.md together grant rights.
   - COMMERCIAL_LICENSE.md explains how to request a separate written agreement.
 
 Pinned upstream provenance:
-  - Release commit: b3a81ea15220d7dee36e5e12363dea9d7db2acaa
-  - Annotated tag object: 67faceeb75e53196151be883b71eb46068971c70
-  - LICENSE SHA-256 (LF): 5da4e0ec104ddfba30142cc5f901a131798464e77df90477bdb8cc6313ffb384
-  - LICENSE-ADDITIONAL-PERMISSIONS.md SHA-256 (LF): 260364ec4b506e6b388ba1c3a40de0383ec4860323bd92c9fda1e684e510df03
+  - Release commit: <RELEASE COMMIT SHA>
+  - Annotated tag object: <ANNOTATED TAG OBJECT SHA>
+  - LICENSE SHA-256 (LF): <LICENSE LF SHA-256>
+  - LICENSE-ADDITIONAL-PERMISSIONS.md SHA-256 (LF): <COMPANION LF SHA-256>
 
 Earlier editions published prior to adopting this version remain governed by
 the license terms carried in those copies.
