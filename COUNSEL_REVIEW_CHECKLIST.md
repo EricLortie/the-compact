@@ -1,6 +1,8 @@
 # Counsel & Owner Review Checklist (`v1.0.0-rc1` → `v1.0.0`)
 
 > **Temporary review file:** Remove or archive this checklist before tagging final `v1.0.0`. It grants no rights and is not part of the license instrument.
+>
+> **Working posture (owner note for future counsel):** This candidate captures the owner's plain-English intent pre-launch so the repo is clear, legible, and honest for visitors and builders now. When launch funding is available for formal legal review, counsel should tighten any wobbly edges to match the underlying intent below without losing its spirit.
 
 This checklist consolidates the open legal and policy decisions to verify with Canadian IP counsel before promoting `v1.0.0-rc1` to immutable tag `v1.0.0`.
 
@@ -8,9 +10,9 @@ This checklist consolidates the open legal and policy decisions to verify with C
 - Confirm that the rewritten **Scope and acceptance**, **Common terms**, and **Small Business Grant** clauses in `LICENSE` (introduced in `v0.11-pre1.0`) are legally independent of PolyForm Small Business License 1.0.0 so they do not implicate PolyForm's no-derivatives license condition.
 - Confirm that patent defense, copyright/patent grant breadth, downstream survival, and **No Liability** disclaimers achieve the intended effect under Canadian and major foreign jurisdictions.
 
-## 2. "Frontier AI Developer" Definition (`LICENSE`, Universal Conditions)
-- Current wording: *"an organization that develops and offers or commissions the development of a general-purpose foundation model for commercial deployment across unrelated tasks, directly or through an affiliate."*
-- Question for counsel: Is this crisp enough to avoid chilling small open-weight / vertical model builders, or should `v1.0.0` add an objective floor (e.g., training compute / commercial scale / revenue) or rely on the commercial-deployment + general-purpose criteria as drafted?
+## 2. "Frontier AI Developer" Definition (`LICENSE`, Universal Conditions — Owner Direction Recorded)
+- **Owner direction:** Protect independent "small fries" (solo builders, small teams, and Grant 2 researchers tinkering with small specialized or open-weight civilian models without excluded backing) while keeping frontier AI labs and bad actors locked out — because of how frontier AI developers operate and what that concentrates.
+- **Counsel check:** Verify the small-builder clarification in `LICENSE` protects independent builders cleanly without letting stealth VC-funded frontier labs or bad actors slip past the frontier bar or Universal Conditions 1–3.
 
 ## 3. Private Capacity vs. Professional Affiliation & Compute Sponsorship (`LICENSE` & Grant 1)
 - Confirm whether *"Prior employment alone does not disqualify private activity"* plus the Grant 1 Non-Proxy Condition draws a clear line for an individual who works at a large tech company or frontier lab during the day and explores the software privately at home on personal hardware.
@@ -27,13 +29,13 @@ This checklist consolidates the open legal and policy decisions to verify with C
 ## 6. General-Software Broadening (`LICENSE` & `LICENSE-ADDITIONAL-PERMISSIONS.md` §6.3 — New in `v1.0.0-rc1`)
 - Confirm that broadening *"games, mods and support"* / *"in-game role"* / *"Original gameplay coverage"* to cover applications, simulations, extensions, tutorials, and demonstrations preserves all intended protections for **The Liminal**, **LaborForge**, and independent third-party adopters without inadvertently opening an AI-product loophole in Universal Condition 2.
 
-## 7. Governing Law, Forum & Contracting Identity
-- Decide whether the specimen license text should remain jurisdiction-neutral (omitting a governing-law clause, letting each adopter rely on applicable law or optional terms in `NOTICE` / `COMMERCIAL_LICENSE.md`) or include an optional reference to the licensor's jurisdiction named in `NOTICE`.
-- Confirm contracting entity / assignment language (`LICENSE-ADDITIONAL-PERMISSIONS.md` §8.3) for individual pre-incorporation licensors.
+## 7. Governing Law, Forum & Contracting Identity (Deferred for Now)
+- **Owner direction:** Leave governing law omitted from the specimen text for now (keep it jurisdiction-neutral until counsel review).
+- **Counsel check:** Confirm whether to keep governing law omitted or add an optional reference to the licensor's jurisdiction in `NOTICE`, and confirm contracting entity / assignment language (`LICENSE-ADDITIONAL-PERMISSIONS.md` §8.3) for individual pre-incorporation licensors.
 
-## 8. Meta-License for Third-Party Adopters (`README.md`)
-- Review the **Reuse of This License Text (Meta-License)** clause in `README.md` (verbatim reuse permitted; modified versions may not be named "The Compact" or carry `Pinned-Compact:` pointing to this repo; templates/spec/verifier under CC0 1.0).
-- Confirm whether a standalone `LICENSE-OF-THE-COMPACT.txt` or `META-LICENSE.md` file is preferable before `v1.0.0`.
+## 8. Meta-License for Third-Party Adopters (`META-LICENSE.md` — Added)
+- Added standalone `META-LICENSE.md` (verbatim reuse permitted; modified versions may not be named "The Compact" or carry `Pinned-Compact:` pointing to this repo; templates/spec/verifier under CC0 1.0).
+- **Counsel check:** Review `META-LICENSE.md` wording before tagging `v1.0.0`.
 
 ## Pre-Tagging Gate for Final `v1.0.0`
 1. Resolve items 1–8 above and record written owner + counsel sign-off.

@@ -34,6 +34,7 @@ The Compact is drawn to keep large commercial incumbents, frontier AI labs, mili
 
 - **Organic small-business growth isn't an ambush:** Crossing 100 workers through ordinary hiring isn't what this license is trying to police. A previously qualifying small business or worker cooperative that reaches 100 workers solely through ordinary hiring (not M&A with a non-qualifying entity, while complying with all Universal Conditions) gets a **60-day transition window** to arrange a commercial agreement, wind down, or come back below the cap.
 - **Accidental notice slips aren't a trap:** Paperwork mistakes by teachers, libraries, hobbyists, or small communities aren't what this license cares about punishing. First-time, good-faith omissions of a required notice, license file, or attribution line in an otherwise qualifying Commons Grant distribution carry a **32-day cure period** after written notice — reserving immediate automatic termination for Universal Condition, Non-Proxy, and excluded scale or institutional breaches.
+- **Frontier AI lockouts protect small builders:** The frontier-developer bar targets large-scale and externally capitalized general-purpose foundation model developers because of how they operate and what that concentrates — not solo builders or qualifying small/Grant 2 teams tinkering with local, specialized, or fully open-weight civilian models on their own steam (while Universal Conditions 1–3 still lock out commercial/proprietary model training, sponsor capture, and harmful uses at any size).
 
 ## Pinned Provenance (`v1.0.0-rc1` — Pending Tag)
 
@@ -61,8 +62,8 @@ python scripts/verify_compact.py --adopter /path/to/your-repo --package /path/to
 
 ## Reuse of This License Text (Meta-License)
 
-Copyright (c) 2026 Eric Lortie.
+See **[META-LICENSE.md](META-LICENSE.md)** for full terms:
 
-- **Verbatim adoption permitted:** Anyone may copy and distribute `LICENSE` and `LICENSE-ADDITIONAL-PERMISSIONS.md` **verbatim and unmodified** to license their own software, provided they keep both filenames intact, identify their own project, covered edition, licensor, and contact in their project's `NOTICE`, and do not imply endorsement by Eric Lortie.
-- **No modified "The Compact":** You may not call any modified or derivative license text "The Compact" or use a `Pinned-Compact:` pointer to this repository on altered text.
-- **Templates, registry, and tooling (CC0 1.0):** `templates/`, `ROBOTS_AND_SIGNALS.txt`, `compact-spec.json`, and `scripts/verify_compact.py` are dedicated to the public domain under CC0 1.0 so projects can copy, adapt, and run them freely.
+- **Verbatim adoption permitted:** Anyone may copy and distribute `LICENSE` and `LICENSE-ADDITIONAL-PERMISSIONS.md` **verbatim and unmodified** to license their own software (keeping filenames intact, identifying their own licensor in `NOTICE`, and not implying endorsement by Eric Lortie).
+- **No modified "The Compact":** Modified or derivative license texts may not be named "The Compact" or carry a `Pinned-Compact:` link to this repository.
+- **Templates, registry, and tooling (CC0 1.0):** `templates/`, `ROBOTS_AND_SIGNALS.txt`, `compact-spec.json`, and `scripts/verify_compact.py` are dedicated to the public domain under CC0 1.0.

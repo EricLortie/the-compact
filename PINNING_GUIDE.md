@@ -38,4 +38,4 @@ python scripts/verify_compact.py --adopter /path/to/your-repo --package /path/to
 
 - Do **not** move or alter a published release tag.
 - Do **not** claim adoption by another project or imply endorsement by the author of The Compact.
-- For meta-license rules governing reuse of this license text, see [README.md](README.md#reuse-of-this-license-text-meta-license).
+- For meta-license rules governing reuse of this license text, see [META-LICENSE.md](META-LICENSE.md).
