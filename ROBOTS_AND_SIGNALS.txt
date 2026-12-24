@@ -4,7 +4,7 @@
 # Article 4(3) and equivalent laws worldwide) to train, pretrain, post-train, fine-tune,
 # distill, run RL on, or commercially benchmark AI models requires a written license.
 #
-# Compact spec: https://github.com/EricLortie/the-compact/tree/v0.11-pre1.0
+# Compact spec: https://github.com/EricLortie/the-compact/tree/v1.0.0-rc1
 # Project licensing: <PROJECT URL>/license/   Terms: <PROJECT URL>/terms/
 
 User-agent: *

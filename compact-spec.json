@@ -1,15 +1,16 @@
 {
   "schema": "commons.compact.v1",
-  "version": "0.11-pre1.0",
-  "status": "pre-1.0",
+  "version": "1.0.0-rc1",
+  "status": "release-candidate",
   "canonicalRepo": "https://github.com/EricLortie/the-compact",
   "sourceAvailable": true,
   "osiOpenSource": false,
-  "spdx": "LicenseRef-Commons-Compact-0.11-pre1",
+  "spdx": "LicenseRef-Commons-Compact-1.0.0-rc1",
   "smallBusinessGrant": {
     "limitedByUniversalConditions": true,
     "firstTaxYear": "cumulative_group_revenue_since_formation",
-    "firstWrittenNoticeCureDays": 32
+    "firstWrittenNoticeCureDays": 32,
+    "ordinaryHiringTransitionDays": 60
   },
   "universalConditions": {
     "appliesTo": [
@@ -95,7 +96,8 @@
     "subjectToUniversalConditions": true,
     "unrestrictedOpenPublicationPublicInterestGrantsPermitted": true,
     "largeEntityFreeAuditOrFleetEvalPermitted": false,
-    "originalGameplayCoverage": "conditional_section_6_3",
+    "originalCoverageAndTutorials": "conditional_section_6_3",
+    "commonsGoodFaithNoticeCureDays": 32,
     "remediationNoticeDays": 90
   },
   "boundaryVerificationFixtures": [
@@ -160,7 +162,7 @@
       "expectedQualified": true
     }
   ],
-  "pinnedCompact": "https://github.com/EricLortie/the-compact/tree/v0.11-pre1.0",
+  "pinnedCompact": "https://github.com/EricLortie/the-compact/tree/v1.0.0-rc1",
   "files": [
     "LICENSE",
     "LICENSE-ADDITIONAL-PERMISSIONS.md"

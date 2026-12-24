@@ -1,11 +1,11 @@
 # Commercial & Institutional Licensing — <PROJECT NAME>
 
 Required Notice: Copyright (c) <YEAR> <LICENSOR NAME> (<PROJECT URL>)
-Pinned-Compact: https://github.com/EricLortie/the-compact/tree/v0.11-pre1.0
+Pinned-Compact: https://github.com/EricLortie/the-compact/tree/v1.0.0-rc1
 
 <PROJECT NAME> is **source-available, not OSI-approved open source**. Its
 public terms ([`LICENSE`](LICENSE) + [`LICENSE-ADDITIONAL-PERMISSIONS.md`](LICENSE-ADDITIONAL-PERMISSIONS.md),
-pinned to [`EricLortie/the-compact@v0.11-pre1.0`](https://github.com/EricLortie/the-compact/tree/v0.11-pre1.0))
+pinned to [`EricLortie/the-compact@v1.0.0-rc1`](https://github.com/EricLortie/the-compact/tree/v1.0.0-rc1))
 govern only editions that adopt them; if this summary differs, those two
 license files govern. This page explains separate written agreements and does
 not grant or revoke rights.
@@ -18,7 +18,11 @@ if your use requires a license and no public grant covers it, including:
 1. **Non-qualifying commercial organizations:** Commercial groups reaching or
    exceeding `LICENSE`'s Small Business limits (`100` or more workers, or
    `1,000,000 USD` 2019 CPI-U adjusted prior-tax-year revenue or more,
-   aggregated under common control);
+   aggregated under common control). *(Growing organically past 100 workers is
+   not meant to be a sudden cliff: a previously qualifying group that reaches
+   100 workers solely through ordinary hiring while following all Universal
+   Conditions has a 60-day transition window under `LICENSE` to reach out and
+   arrange a separate agreement.)*
 2. **Frontier AI developers & commercial/sponsor-directed AI training or
    benchmarking:** Frontier AI developers (who must obtain a separate agreement
    before exercising any permission under The Compact), model vendors, data

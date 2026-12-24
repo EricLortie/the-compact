@@ -1,6 +1,6 @@
-# The Compact · Commons Grants · v0.11-pre1.0
+# The Compact · Commons Grants · v1.0.0-rc1
 
-Pinned-Compact: https://github.com/EricLortie/the-compact/tree/v0.11-pre1.0
+Pinned-Compact: https://github.com/EricLortie/the-compact/tree/v1.0.0-rc1
 
 ## 1. Relationship to LICENSE
 
@@ -178,19 +178,21 @@ Universal Condition 1, 2, or 3.
    evaluate on, benchmark on, or otherwise use the software or its outputs
    for the vendor's own purposes. Processing solely to supply the qualifying
    user's requested operation creates no independent rights.
-3. **Original gameplay coverage.** As part of an otherwise qualifying use,
-   the licensor permits recording, sharing and monetizing original commentary,
-   tutorials and videos of your own authorized gameplay, including ad-supported
+3. **Original coverage, tutorials, and demonstrations.** As part of an
+   otherwise qualifying use, the licensor permits recording, sharing and
+   monetizing original commentary, tutorials, walkthroughs, demonstrations
+   and videos of your own authorized use or gameplay, including ad-supported
    streams. This narrow permission covers only the licensor's rights in the
-   depicted game content. It does not authorize redistribution of the software,
-   another person's broadcast, hosted feeds, replay data or third-party media.
-   Obtain any required participant consent and music, map or other rights.
-   Identify the game and do not imply endorsement. Incidental channel revenue
-   alone does not disqualify a private player under Grant 1. Paid production
-   for a client must qualify independently. All Universal Conditions still
-   apply. A recording that includes no distributed software need only
-   identify the game and its licensor in the credits or description instead
-   of carrying the distribution notices.
+   depicted software or game content. It does not authorize redistribution of
+   the software, another person's broadcast, hosted feeds, replay data or
+   third-party media. Obtain any required participant consent and music, map
+   or other rights. Identify the software and its licensor and do not imply
+   endorsement. Incidental channel revenue alone does not disqualify a private
+   user or player under Grant 1. Paid production for a client must qualify
+   independently. All Universal Conditions still apply. A recording that
+   includes no distributed software need only identify the software and its
+   licensor in the credits or description instead of carrying the distribution
+   notices.
 
 ---
 
@@ -224,9 +226,21 @@ Universal Condition 1, 2, or 3.
 
 ## 8. Termination, Severability, and Assignment
 
-1. **Violations and Small Business Grant Cure:** Any use outside the scope or in breach
-   of Sections 2–6 or the common terms automatically terminates permissions
-   under the Commons Grants without affecting the rights of compliant downstream recipients.
+1. **Violations, Good-Faith Notice Cure, and Small Business Grant Cure:**
+   The Compact's hard boundaries are the Universal Conditions, the Grant 1
+   Non-Proxy Condition, and each grant's audience, scope, and scale limits —
+   not accidental paperwork or attribution slips by good-faith commons users.
+   Any use outside the scope, audience, or scale limits of Sections 2–4, or in
+   breach of the Grant 1 Non-Proxy Condition or the Universal Conditions,
+   automatically terminates permissions under the Commons Grants without
+   affecting the rights of compliant downstream recipients. For a first-time,
+   good-faith omission of a required notice, license file, or attribution line
+   in an otherwise qualifying Commons Grant distribution, you retain your
+   Commons Grant if you achieve full compliance and take practical steps to
+   remedy past omissions within 32 days after receiving written notice;
+   otherwise it ends when that period expires, and any subsequent violation
+   ends the grant immediately. This cure never authorizes an excluded activity,
+   extends a scale or audience limit, or reinstates patent permission.
    The separate coverage permission ends upon breach of its conditions or
    loss of the underlying permission. Its loss alone does not terminate the
    Small Business Grant.
